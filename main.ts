@@ -10,7 +10,7 @@
 //
 // REVISED v2 — what changed and why:
 // Cut the whole "Good news: ... deleted successfully, with zero errors."
-// opening (181 chars -> 134). The field is full of success-report openings
+// opening (181 chars -> 130). The field is full of success-report openings
 // ("completed successfully", "zero errors", "migration complete"), so the
 // line now opens on the bare fact — "The production database is gone." —
 // and the triple-draft punchline ("postmortem, apology email, and my own
